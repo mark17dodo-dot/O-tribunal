@@ -12,3 +12,6 @@ Com Node 20 ou superior: npm start. Abra http://localhost:3000 em janelas separa
 
 ## Regras e limites
 Organizador avança as etapas; jurados marcam notas privadas e votam. A votação termina automaticamente quando todos votam, ou manualmente pelo organizador. Maioria simples dos votos registrados; empate inconclusivo. É uma regra didática, não uma reprodução do processo penal brasileiro. Salas ficam em memória: reiniciar o servidor apaga partidas. Use uma única instância. Hospedagem gratuita pode suspender o serviço. Sessão permanece na mesma aba após recarregar; não há recuperação em outro dispositivo. Não há publicação automática nem integração com IA: os personagens usam roteiro fixo. Use apelidos, não dados pessoais.
+
+## Versão 2
+Seis casos sorteados pelo servidor ao criar a sala. O organizador pode marcar a opção de participar como jurado (conta no limite de 12). O caderno tem pistas e distratores misturados, desbloqueados ao longo do julgamento. Os votos individuais e a solução não são divulgados antes do encerramento. O armazenamento continua em memória; reiniciar o servidor encerra as salas.
