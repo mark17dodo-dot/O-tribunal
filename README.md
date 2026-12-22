@@ -18,3 +18,5 @@ Seis casos sorteados pelo servidor ao criar a sala. O organizador pode marcar a 
 
 ## Versão 3
 Caderno integral desde a sala de espera, com novos distratores narrativos e retratos vetoriais variados. A lista pode antecipar detalhes das provas; a solução final continua reservada ao veredito.
+
+V4: seis casos de 23 etapas, documentos consultáveis e retratos vetoriais revisados.
