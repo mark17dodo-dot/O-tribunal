@@ -15,3 +15,6 @@ Organizador avança as etapas; jurados marcam notas privadas e votam. A votaçã
 
 ## Versão 2
 Seis casos sorteados pelo servidor ao criar a sala. O organizador pode marcar a opção de participar como jurado (conta no limite de 12). O caderno tem pistas e distratores misturados, desbloqueados ao longo do julgamento. Os votos individuais e a solução não são divulgados antes do encerramento. O armazenamento continua em memória; reiniciar o servidor encerra as salas.
+
+## Versão 3
+Caderno integral desde a sala de espera, com novos distratores narrativos e retratos vetoriais variados. A lista pode antecipar detalhes das provas; a solução final continua reservada ao veredito.
